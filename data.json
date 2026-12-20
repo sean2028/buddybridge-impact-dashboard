@@ -1,0 +1,539 @@
+{
+  "metrics": [
+    {
+      "label": "Themes assessed",
+      "value": 9,
+      "note": "Cross-source themes currently tracked"
+    },
+    {
+      "label": "Core model",
+      "value": "Aligned",
+      "note": "Exposure + practical peer skills → interaction / belonging"
+    },
+    {
+      "label": "Strongly aligned",
+      "value": 5,
+      "note": "Converges across stakeholder + practice/outcome evidence"
+    },
+    {
+      "label": "8-unit curriculum",
+      "value": "Aligned",
+      "note": "Current evidence supports relevance of existing curriculum"
+    },
+    {
+      "label": "Watch-list / emerging",
+      "value": 2,
+      "note": "Promising but not yet fully corroborated"
+    },
+    {
+      "label": "Main watch-list",
+      "value": "Self-advocacy",
+      "note": "Need more independent parent/staff/participant evidence"
+    },
+    {
+      "label": "Direct divergences",
+      "value": 0,
+      "note": "Contradictory evidence across sources"
+    },
+    {
+      "label": "New uncorroborated theme",
+      "value": "ND peer modeling",
+      "note": "Raised by Liz; not yet repeated elsewhere"
+    }
+  ],
+  "themes": [
+    {
+      "theme": "Exposure / familiarity",
+      "liz": "Strong",
+      "parents": "Strong",
+      "bb": "Supported",
+      "fcsn": "Strong",
+      "logs": "Supported",
+      "overall": "Strongly aligned",
+      "note": "No substantive divergence"
+    },
+    {
+      "theme": "Participation vs. genuine belonging",
+      "liz": "Strong",
+      "parents": "Supported",
+      "bb": "Supported",
+      "fcsn": "Supported",
+      "logs": "Supported",
+      "overall": "Strongly aligned",
+      "note": "No substantive divergence"
+    },
+    {
+      "theme": "NT preparedness / understanding",
+      "liz": "Strong",
+      "parents": "Supported",
+      "bb": "Supported",
+      "fcsn": "Strong",
+      "logs": "Supported",
+      "overall": "Strongly aligned",
+      "note": "No substantive divergence"
+    },
+    {
+      "theme": "Practical communication / inclusion skills",
+      "liz": "Strong",
+      "parents": "Strong",
+      "bb": "Strong",
+      "fcsn": "Strong",
+      "logs": "Supported",
+      "overall": "Strongly aligned",
+      "note": "No substantive divergence"
+    },
+    {
+      "theme": "Repeated interaction / relationship-building",
+      "liz": "Supported",
+      "parents": "Strong",
+      "bb": "Strong",
+      "fcsn": "Supported",
+      "logs": "Supported",
+      "overall": "Strongly aligned",
+      "note": "No substantive divergence"
+    },
+    {
+      "theme": "Self-advocacy / asking for help",
+      "liz": "Emerging",
+      "parents": "Not established",
+      "bb": "Emerging",
+      "fcsn": "Emerging",
+      "logs": "Supported",
+      "overall": "Emerging / watch list",
+      "note": "Stakeholder convergence incomplete"
+    },
+    {
+      "theme": "ND representation / peer modeling",
+      "liz": "New theme",
+      "parents": "Not established",
+      "bb": "Not established",
+      "fcsn": "Not established",
+      "logs": "Not established",
+      "overall": "New / uncorroborated",
+      "note": "Raised by Liz only so far"
+    },
+    {
+      "theme": "Formal support vs. peer/community layer",
+      "liz": "Complementary",
+      "parents": "Complementary",
+      "bb": "Complementary",
+      "fcsn": "Complementary",
+      "logs": "Not measured",
+      "overall": "Aligned / complementary",
+      "note": "Different roles, not a conflict"
+    },
+    {
+      "theme": "Individual differences / flexibility",
+      "liz": "Emerging",
+      "parents": "Supported",
+      "bb": "Supported",
+      "fcsn": "Supported",
+      "logs": "Emerging",
+      "overall": "Aligned",
+      "note": "Not central, but consistent"
+    }
+  ],
+  "sources": {
+    "Ms Liz": [
+      {
+        "Theme": "Social exclusion / being overlooked",
+        "Evidence / Takeaway": "ND young people may feel unseen or unheard when others avoid or overlook people who look, act, or communicate differently.",
+        "Strength": "Strong",
+        "BuddyBridge Relevance": "Units 5, 6, 8",
+        "Implication": "Active peer inclusion matters.",
+        "Caution": "One stakeholder perspective."
+      },
+      {
+        "Theme": "Lack of exposure / familiarity",
+        "Evidence / Takeaway": "People without prior exposure to special-needs individuals may feel uncertain or afraid about interacting.",
+        "Strength": "Strong / repeated",
+        "BuddyBridge Relevance": "Community implementation",
+        "Implication": "Repeated exposure can normalize interaction.",
+        "Caution": "Do not infer causality from interview alone."
+      },
+      {
+        "Theme": "NT preparedness",
+        "Evidence / Takeaway": "Unfamiliarity/nervousness can interfere with interaction; exposure/familiarity are important.",
+        "Strength": "Strong",
+        "BuddyBridge Relevance": "Units 1–3",
+        "Implication": "Practical preparation for NT peers is relevant.",
+        "Caution": "Stakeholder relevance, not program-effect proof."
+      },
+      {
+        "Theme": "Presence vs. meaningful inclusion",
+        "Evidence / Takeaway": "Same school/activity space is not enough if ND students remain socially separated.",
+        "Strength": "Strong",
+        "BuddyBridge Relevance": "Unit 8",
+        "Implication": "Access should progress toward interaction and connection.",
+        "Caution": "Do not equate co-location with belonging."
+      },
+      {
+        "Theme": "Practical peer inclusion",
+        "Evidence / Takeaway": "Invite ND peers into groups/activities; do not assume someone else will help.",
+        "Strength": "Strong",
+        "BuddyBridge Relevance": "Units 5–6",
+        "Implication": "Concrete peer behaviors are important.",
+        "Caution": null
+      },
+      {
+        "Theme": "Authentic interaction",
+        "Evidence / Takeaway": "Interact naturally and genuinely rather than performatively or with excessive difference.",
+        "Strength": "Strong",
+        "BuddyBridge Relevance": "Units 3, 5, 8",
+        "Implication": "Belonging depends on genuine relationship.",
+        "Caution": null
+      },
+      {
+        "Theme": "Trust before support/advice",
+        "Evidence / Takeaway": "Listen, create a nonjudgmental space, and build rapport before rushing to advice.",
+        "Strength": "Strong",
+        "BuddyBridge Relevance": "Unit 3 / boundaries",
+        "Implication": "Peer support should begin with listening.",
+        "Caution": null
+      },
+      {
+        "Theme": "Self-advocacy / help-seeking",
+        "Evidence / Takeaway": "Fear of peer judgment or stigma may discourage students from seeking support even when it exists.",
+        "Strength": "Emerging",
+        "BuddyBridge Relevance": "Potential gap / watch list",
+        "Implication": "Investigate whether self-advocacy is a recurring unmet need.",
+        "Caution": "Needs independent corroboration."
+      },
+      {
+        "Theme": "ND representation / peer modeling",
+        "Evidence / Takeaway": "ND individuals supporting/mentoring other ND individuals and relatable representation may be valuable.",
+        "Strength": "New theme",
+        "BuddyBridge Relevance": "Not a current primary mechanism",
+        "Implication": "Track whether this recurs.",
+        "Caution": "Do not add to curriculum yet."
+      },
+      {
+        "Theme": "Professional boundaries",
+        "Evidence / Takeaway": "Student leaders should not diagnose or replace counselors, teachers, doctors, or other professionals.",
+        "Strength": "Clear",
+        "BuddyBridge Relevance": "Defines BB scope",
+        "Implication": "BB is peer/community inclusion, not professional intervention.",
+        "Caution": null
+      }
+    ],
+    "ND Parents": [
+      {
+        "Theme": "Social exposure / community interaction",
+        "Evidence / Takeaway": "Community social exposure was discussed as a useful complement to existing formal/funded supports.",
+        "Strength": "Supported",
+        "BuddyBridge Relevance": "Community implementation",
+        "Implication": "BB can occupy a complementary peer/community inclusion layer.",
+        "Caution": "Do not frame as replacing formal services."
+      },
+      {
+        "Theme": "Familiarity / repeated interaction",
+        "Evidence / Takeaway": "Familiarity was identified as helping a child feel that they belong rather than simply participate.",
+        "Strength": "Strong",
+        "BuddyBridge Relevance": "Community implementation + Unit 8",
+        "Implication": "Repeated interaction may help move access toward belonging.",
+        "Caution": "Panel transcript does not reliably identify every speaker."
+      },
+      {
+        "Theme": "Participation vs. belonging",
+        "Evidence / Takeaway": "Participation was distinguished from genuinely feeling that one belongs.",
+        "Strength": "Supported",
+        "BuddyBridge Relevance": "Unit 8",
+        "Implication": "Presence is only an early step.",
+        "Caution": "Do not treat silence as panel agreement."
+      },
+      {
+        "Theme": "NT preparedness / patience",
+        "Evidence / Takeaway": "NT peers may not be prepared to remain patient or understand different interaction needs.",
+        "Strength": "Supported",
+        "BuddyBridge Relevance": "Units 1–3",
+        "Implication": "NT education should include practical interaction guidance.",
+        "Caution": null
+      },
+      {
+        "Theme": "Processing time",
+        "Evidence / Takeaway": "Allowing more time for processing/responding was raised as a helpful behavior.",
+        "Strength": "Strong",
+        "BuddyBridge Relevance": "Unit 3",
+        "Implication": "Existing respectful-communication content is directly relevant.",
+        "Caution": null
+      },
+      {
+        "Theme": "Individual differences / flexibility",
+        "Evidence / Takeaway": "Needs vary across the neurodivergent spectrum.",
+        "Strength": "Supported",
+        "BuddyBridge Relevance": "Units 1–3",
+        "Implication": "Avoid one-size-fits-all interaction rules.",
+        "Caution": null
+      },
+      {
+        "Theme": "Formal school supports",
+        "Evidence / Takeaway": "IEPs and school supports were acknowledged.",
+        "Strength": "Existing support",
+        "BuddyBridge Relevance": "Defines complementary role",
+        "Implication": "BB should remain additive to institutional supports.",
+        "Caution": null
+      },
+      {
+        "Theme": "Self-advocacy / asking for help",
+        "Evidence / Takeaway": "Question was asked, but the transcript does not preserve enough reliable response content to code a finding.",
+        "Strength": "Not established",
+        "BuddyBridge Relevance": "Watch list only",
+        "Implication": "Do not count this panel as confirming the self-advocacy hypothesis.",
+        "Caution": "Insufficient transcript evidence."
+      }
+    ],
+    "BuddyBridge": [
+      {
+        "Practice / Component": "Recurring community activities",
+        "Evidence / Observation": "Adaptive badminton/pickleball and community interaction create repeated opportunities for ND and NT youth to interact.",
+        "Theme": "Exposure / familiarity",
+        "Strength": "Strong",
+        "What it supports": "Social exposure + familiarity mechanism",
+        "Limit": "Attendance alone does not prove belonging.",
+        "Next use": "Continue repeat tracking and observation."
+      },
+      {
+        "Practice / Component": "8-unit curriculum",
+        "Evidence / Observation": "Units cover understanding ND, communication, online kindness, inclusion, allyship, repair, and access-to-belonging.",
+        "Theme": "Practical peer preparation",
+        "Strength": "Strong",
+        "What it supports": "Addresses NT understanding + concrete peer behaviors.",
+        "Limit": "Relevance evidence is stronger than causal outcome evidence.",
+        "Next use": "Refine based on stakeholder themes."
+      },
+      {
+        "Practice / Component": "Unit 3 — Respectful Communication",
+        "Evidence / Observation": "Includes processing time, clear respectful language, asking before helping, and flexible communication.",
+        "Theme": "Communication / processing",
+        "Strength": "Strong",
+        "What it supports": "Directly aligns with ND parent panel and Liz themes.",
+        "Limit": "Need more structured pre/post measurement.",
+        "Next use": "Add pre/post NT confidence / practical-knowledge measures."
+      },
+      {
+        "Practice / Component": "Unit 5 — Inclusion in Practice",
+        "Evidence / Observation": "Focuses on inviting participation, adapting participation, and engaging ND peers.",
+        "Theme": "Practical inclusion",
+        "Strength": "Strong",
+        "What it supports": "Aligns with Liz's call for active inclusion.",
+        "Limit": "Behavior counts not yet systematic across all sessions.",
+        "Next use": "Track invitations/helping/shared activity."
+      },
+      {
+        "Practice / Component": "Unit 8 — From Access to Belonging",
+        "Evidence / Observation": "Explicitly distinguishes access from belonging.",
+        "Theme": "Participation vs. belonging",
+        "Strength": "Strong",
+        "What it supports": "Directly aligns with Liz and parent panel.",
+        "Limit": "Belonging remains partly self-reported / qualitative.",
+        "Next use": "Continue ND belonging + repeat participation measures."
+      },
+      {
+        "Practice / Component": "BuddyBridge parent feedback",
+        "Evidence / Observation": "Five formal parent feedback responses documented across 2026 BuddyBridge activities.",
+        "Theme": "Third-party feedback",
+        "Strength": "Supported",
+        "What it supports": "Adds family perspective to implementation evidence.",
+        "Limit": "Do not assume all five belong to a single session.",
+        "Next use": "Keep session-level attribution precise."
+      },
+      {
+        "Practice / Component": "Self-advocacy",
+        "Evidence / Observation": "Not currently a primary curriculum focus.",
+        "Theme": "Potential gap",
+        "Strength": "Emerging",
+        "What it supports": "Creates a watch-list question rather than a current program conclusion.",
+        "Limit": "Insufficient cross-stakeholder evidence.",
+        "Next use": "Monitor before curriculum change."
+      }
+    ],
+    "FCSN": [
+      {
+        "Date / Session": "2026-09-19 East Bay",
+        "Reach": "~15 ND; 2 NT incl. Sean",
+        "Observed / Measured Evidence": "Some ND participants initially appeared excluded; Sean encouraged another NT volunteer to invite remaining ND participants, and later all appeared comfortable joining.",
+        "Theme": "Active inclusion / invitation",
+        "Strength": "Supported",
+        "Interpretation": "Peer invitation can help move participants into shared activity.",
+        "Limitation": "Qualitative observation only; no formal survey.",
+        "Follow-up": "Use structured behavior log in future."
+      },
+      {
+        "Date / Session": "2026-10-03 East Bay",
+        "Reach": "20+ ND; 3 NT incl. Sean",
+        "Observed / Measured Evidence": "10 ND surveys: overall 4.90/5; independent NT respondents (n=2) all 5/5; Sean observation marked all target behaviors clearly observed.",
+        "Theme": "Comfort / belonging / interaction",
+        "Strength": "Strong",
+        "Interpretation": "Multiple evidence types point toward positive session experience.",
+        "Limitation": "Small respondent counts; session-level only.",
+        "Follow-up": "Continue triangulation."
+      },
+      {
+        "Date / Session": "2026-10-23 East Bay",
+        "Reach": "20+ ND; 3 NT incl. Sean",
+        "Observed / Measured Evidence": "Existing log showed help-seeking/self-advocacy weaker than other dimensions; Kevin increasingly approached Bo and sought assistance after comfort developed.",
+        "Theme": "Self-advocacy / relationship",
+        "Strength": "Emerging",
+        "Interpretation": "Comfort and relationship may support asking for help.",
+        "Limitation": "Do not infer causal mechanism from one example; survey count should be verified before external use.",
+        "Follow-up": "Replicate help-seeking measurement."
+      },
+      {
+        "Date / Session": "2026-12-12 South Bay",
+        "Reach": "84 ND; 10 NT; 2 staff",
+        "Observed / Measured Evidence": "NT participants initially appeared to have limited exposure/understanding. After Sean demonstrated practical communication strategies, NT engagement with ND participants became more effective.",
+        "Theme": "NT preparedness / practical skills",
+        "Strength": "Strong",
+        "Interpretation": "Practical communication guidance may help NT participants engage more effectively.",
+        "Limitation": "No formal pre/post confidence score or systematic behavior count.",
+        "Follow-up": "Add NT pre/post + structured observation."
+      }
+    ],
+    "Logs & Outcomes": [
+      {
+        "Measure / Source": "Oct. 3 ND survey",
+        "Recorded Outcome": "10 respondents; Q1=5.0, Q2=5.0, Q3=5.0, Q4=4.6; overall 4.90/5.",
+        "Theme": "Comfort / inclusion / return interest",
+        "Evidence Type": "ND self-report",
+        "Strength": "Strong",
+        "Interpretation": "High session-level comfort and inclusion signal.",
+        "Caution": "Small sample; not population-level evidence."
+      },
+      {
+        "Measure / Source": "Oct. 3 NT survey",
+        "Recorded Outcome": "2 independent NT respondents (excluding Sean) reported 5/5 across all items.",
+        "Theme": "NT understanding / comfort",
+        "Evidence Type": "Independent NT self-report",
+        "Strength": "Supported",
+        "Interpretation": "Positive NT experience in that session.",
+        "Caution": "Very small n."
+      },
+      {
+        "Measure / Source": "Sean observation log",
+        "Recorded Outcome": "Target engagement/social/helping behaviors marked clearly observed in documented sessions.",
+        "Theme": "Observed interaction",
+        "Evidence Type": "Facilitator observation",
+        "Strength": "Supported",
+        "Interpretation": "Behavioral evidence complements surveys.",
+        "Caution": "Observer is also program leader; not independent."
+      },
+      {
+        "Measure / Source": "Parent/staff feedback",
+        "Recorded Outcome": "9 formal parent/staff responses documented overall: 5 BuddyBridge + 4 FCSN.",
+        "Theme": "Third-party validation",
+        "Evidence Type": "Parent/staff feedback",
+        "Strength": "Supported",
+        "Interpretation": "Adds external perspective on experience and participation.",
+        "Caution": "Responses are qualitative and not representative."
+      },
+      {
+        "Measure / Source": "Repeat participation",
+        "Recorded Outcome": "Repeated attendance noted across FCSN/community activities.",
+        "Theme": "Familiarity / relationship",
+        "Evidence Type": "Behavioral context",
+        "Strength": "Supported",
+        "Interpretation": "Repeat attendance is consistent with ongoing comfort/interest.",
+        "Caution": "Repeat attendance is not equivalent to belonging."
+      },
+      {
+        "Measure / Source": "Self-advocacy signal",
+        "Recorded Outcome": "Earlier session data showed help-seeking/asking-for-help weaker than other measures.",
+        "Theme": "Self-advocacy",
+        "Evidence Type": "Participant + observation signal",
+        "Strength": "Emerging",
+        "Interpretation": "Potential gap worth monitoring.",
+        "Caution": "Needs replication and clearer mechanism."
+      }
+    ]
+  },
+  "register": [
+    {
+      "Source": "Ms. Liz",
+      "Source Type": "Educator/counselor",
+      "Theme": "Exposure / familiarity",
+      "Evidence Statement": "Lack of exposure can create uncertainty or nervousness around ND interaction.",
+      "Strength": "Strong",
+      "Supports / Challenges": "Supports",
+      "Date": "Dec 2026",
+      "Limitation": "Single stakeholder",
+      "Dashboard Action": "Keep core finding"
+    },
+    {
+      "Source": "Ms. Liz",
+      "Source Type": "Educator/counselor",
+      "Theme": "Participation vs. belonging",
+      "Evidence Statement": "Co-location does not ensure meaningful inclusion.",
+      "Strength": "Strong",
+      "Supports / Challenges": "Supports",
+      "Date": "Dec 2026",
+      "Limitation": "Single stakeholder",
+      "Dashboard Action": "Keep core finding"
+    },
+    {
+      "Source": "Ms. Liz",
+      "Source Type": "Educator/counselor",
+      "Theme": "Self-advocacy",
+      "Evidence Statement": "Judgment/stigma may inhibit help-seeking even when support exists.",
+      "Strength": "Emerging",
+      "Supports / Challenges": "Supports watch-list",
+      "Date": "Dec 2026",
+      "Limitation": "Needs independent corroboration",
+      "Dashboard Action": "Watch"
+    },
+    {
+      "Source": "ND Parent Panel",
+      "Source Type": "Parent panel",
+      "Theme": "Familiarity / belonging",
+      "Evidence Statement": "Familiarity helps distinguish genuine belonging from simple participation.",
+      "Strength": "Strong",
+      "Supports / Challenges": "Supports",
+      "Date": "Dec 2026",
+      "Limitation": "Speaker attribution limited",
+      "Dashboard Action": "Keep core finding"
+    },
+    {
+      "Source": "ND Parent Panel",
+      "Source Type": "Parent panel",
+      "Theme": "Processing time / patience",
+      "Evidence Statement": "NT peers may need more patience and awareness of different processing needs.",
+      "Strength": "Strong",
+      "Supports / Challenges": "Supports",
+      "Date": "Dec 2026",
+      "Limitation": "Panel transcript fragmented",
+      "Dashboard Action": "Keep curriculum alignment"
+    },
+    {
+      "Source": "FCSN South Bay",
+      "Source Type": "Implementation",
+      "Theme": "NT preparedness",
+      "Evidence Statement": "NT interaction improved after practical communication demonstration.",
+      "Strength": "Strong",
+      "Supports / Challenges": "Supports",
+      "Date": "2026-12-12",
+      "Limitation": "No formal pre/post measure",
+      "Dashboard Action": "Prioritize structured pre/post"
+    },
+    {
+      "Source": "FCSN Oct 23",
+      "Source Type": "Implementation + log",
+      "Theme": "Self-advocacy",
+      "Evidence Statement": "Help-seeking signal lower; one participant increasingly sought peer help with comfort.",
+      "Strength": "Emerging",
+      "Supports / Challenges": "Supports watch-list",
+      "Date": "2026-10-23",
+      "Limitation": "One-session / one-example signal",
+      "Dashboard Action": "Watch"
+    },
+    {
+      "Source": "BB 8-unit curriculum",
+      "Source Type": "Program design",
+      "Theme": "Practical peer skills",
+      "Evidence Statement": "Curriculum directly targets understanding, communication, inclusion, allyship, repair, belonging.",
+      "Strength": "Strong",
+      "Supports / Challenges": "Aligned with stakeholder needs",
+      "Date": "2026",
+      "Limitation": "Program design is not outcome evidence",
+      "Dashboard Action": "Continue / refine"
+    }
+  ]
+}
